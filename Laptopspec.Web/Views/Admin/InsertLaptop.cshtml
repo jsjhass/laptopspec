@@ -1,0 +1,164 @@
+﻿@{
+    ViewData["Title"] = "Insert Laptop";
+}
+@model Laptopspec.Data.Models.LaptopDetail
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12 px-4 py-4">
+            <h2 class="text-primary text-center">Insert New Laptop</h2>
+        </div>
+    </div>
+    <form asp-action="InsertLaptopData" method="post" enctype="multipart/form-data">
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="laptopname" class="form-label">Laptop Name</label>
+                <input type="text" id="laptopname" asp-for="@Model.LaptopName" class="form-control" placeholder="Enter Laptop Name" required />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="processor" class="form-label">Processor</label>
+                <input type="text" id="processor" asp-for="@Model.Processor" class="form-control" placeholder="Enter Processor" required />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="brand" class="form-label">Brand</label>
+                <input type="text" id="brand" asp-for="@Model.Brand" class="form-control" placeholder="Enter Brand Name" required />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="ssd" class="form-label">HDD/SSD</label>
+                <input type="text" id="ssd" asp-for="@Model.Ssd" class="form-control" placeholder="Enter HDD/SSD" required />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="ram" class="form-label">RAM</label>
+                <input type="text" id="ram" asp-for="@Model.Ram" class="form-control" placeholder="Enter RAM" required />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="camera" class="form-label">Camera</label>
+                <input type="text" id="camera" asp-for="@Model.Camera" class="form-control" placeholder="Enter Camera" />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="dispalysize" class="form-label">Dispaly Size</label>
+                <input type="text" id="displaysize" asp-for="@Model.DisplaySize" class="form-control" placeholder="Enter Dispaly Size" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="displaytype" class="form-label">Display Type</label>
+                <input type="text" id="displaytype" asp-for="@Model.DisplayType" class="form-control" placeholder="Enter Dispaly Type" />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="refreshrate" class="form-label">Refresh Rate</label>
+                <input type="text" id="refreshrate" asp-for="@Model.RefreshRate" class="form-control" placeholder="Enter Refresh Rate" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="resolution" class="form-label">Screen Resolution</label>
+                <input type="text" id="resolution" asp-for="@Model.Resolution" class="form-control" placeholder="Enter Resolution" />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="speaker" class="form-label">Speaker</label>
+                <input type="text" id="speaker" asp-for="@Model.Speaker" class="form-control" placeholder="Enter Speaker" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="graphicscard" class="form-label">Graphics Card</label>
+                <input type="text" id="graphicscard" asp-for="@Model.GraphicsCard" class="form-control" placeholder="Enter Graphics Card" />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="battery" class="form-label">Battery</label>
+                <input type="text" id="battery" asp-for="@Model.Battery" class="form-control" placeholder="Enter Battery" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="batterybackup" class="form-label">Battery Backup</label>
+                <input type="text" id="batterybackup" asp-for="@Model.BatteryBackup" class="form-control" placeholder="Enter Battery Backup" />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="batterytype" class="form-label">Battery Type</label>
+                <input type="text" id="batterytype" asp-for="@Model.BatteryType" class="form-control" placeholder="Enter Battery Type" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="bluetooth" class="form-label">Bluetooth</label>
+                <select id="bluetooth" class="form-select" asp-for="@Model.Bluetooth">
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="cache" class="form-label">Cache</label>
+                <input type="text" id="cache" asp-for="@Model.Cache" class="form-control" placeholder="Enter Cache" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="ethernet" class="form-label">Ethernet</label>
+                <input type="text" id="ethernet" asp-for="@Model.Ethernet" class="form-control" placeholder="Enter Ethernet" />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="hdmiport" class="form-label">HDMI Port</label>
+                <input type="number" id="hdmiport" asp-for="@Model.HdmiPort" class="form-control" placeholder="Enter HDMI Port" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="headphone" class="form-label">Headphone</label>
+                <select id="headphone" class="form-select" asp-for="@Model.Headphone">
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="os" class="form-label">Opearating System</label>
+                <input type="text" id="os" asp-for="@Model.Os" class="form-control" placeholder="Enter OS" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="processorcores" class="form-label">Processor Cores</label>
+                <input type="text" id="processorcores" asp-for="@Model.ProcessorCores" class="form-control" placeholder="Enter Processor Cores" />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="processorspeed" class="form-label">Processor Speed</label>
+                <input type="text" id="proceessorspeed" asp-for="@Model.ProcessorSpeed" class="form-control" placeholder="Enter Processor Speed" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="usbport" class="form-label">USB Port</label>
+                <input type="number" id="usbport" asp-for="@Model.UsbPort" class="form-control" placeholder="Enter USB Port" />
+            </div>
+         </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="weight" class="form-label">Laptop Weight</label>
+                <input type="text" id="weight" asp-for="@Model.Weight" class="form-control" placeholder="Enter Weight" />
+            </div>
+            <div class="col-6 px-4 py-4">
+                <label for="wifi" class="form-label">WiFi</label>
+                <select id="wifi" class="form-select" asp-for="@Model.Wifi">
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-6 px-4 py-4">
+                <label for="image" class="form-label">Pick Laptop Image</label>
+                <input type="file" id="image" name="Image" asp-for="@Model.Image" class="form-control" placeholder="Pick Laptop Image" />
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12 px-4 py-4 align-items-center">
+                <button type="submit" class="btn btn-primary btn-lg"><span class="fa fa-save"></span> Save Laptop</button>
+            </div>
+        </div>
+    </form>
+</div>

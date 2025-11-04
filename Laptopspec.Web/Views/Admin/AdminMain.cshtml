@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Admin Home";
+    var message = TempData["message"];
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12 py-4">
+            <a class="btn btn-warning float-end" asp-action="Logout"><span class="fa fa-sign-out"></span> Logout</a>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-12 py-4">
+            <h2>Welcome Admin</h2>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-6 py-4 align-content-center">
+            <a class="btn btn-secondary btn-lg" asp-action="InsertLaptop"><span class="fa fa-laptop"></span> Insert New Laptop</a>
+        </div>
+        <div class="col-6 py-4 align-content-center">
+            <a class="btn btn-secondary btn-lg" asp-action="DeleteLaptop"><span class="fa fa-remove"></span> Delete Laptop</a>
+        </div>
+    </div>
+    @if(message!=null)
+            {
+                <div class="alert alert-info alert-dismissible my-4">@message <button class="btn-close" data-dismiss="alert"></button></div>
+            }
+</div>

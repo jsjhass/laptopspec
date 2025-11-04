@@ -1,0 +1,15 @@
+D:\Projects\Laptopspec\Laptopspec.Data\bin\Debug\net5.0\Laptopspec.Data.deps.json
+D:\Projects\Laptopspec\Laptopspec.Data\bin\Debug\net5.0\Laptopspec.Data.runtimeconfig.json
+D:\Projects\Laptopspec\Laptopspec.Data\bin\Debug\net5.0\Laptopspec.Data.runtimeconfig.dev.json
+D:\Projects\Laptopspec\Laptopspec.Data\bin\Debug\net5.0\Laptopspec.Data.dll
+D:\Projects\Laptopspec\Laptopspec.Data\bin\Debug\net5.0\ref\Laptopspec.Data.dll
+D:\Projects\Laptopspec\Laptopspec.Data\bin\Debug\net5.0\Laptopspec.Data.pdb
+D:\Projects\Laptopspec\Laptopspec.Data\obj\Debug\net5.0\Laptopspec.Data.csproj.AssemblyReference.cache
+D:\Projects\Laptopspec\Laptopspec.Data\obj\Debug\net5.0\Laptopspec.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Laptopspec\Laptopspec.Data\obj\Debug\net5.0\Laptopspec.Data.AssemblyInfoInputs.cache
+D:\Projects\Laptopspec\Laptopspec.Data\obj\Debug\net5.0\Laptopspec.Data.AssemblyInfo.cs
+D:\Projects\Laptopspec\Laptopspec.Data\obj\Debug\net5.0\Laptopspec.Data.csproj.CoreCompileInputs.cache
+D:\Projects\Laptopspec\Laptopspec.Data\obj\Debug\net5.0\Laptopspec.Data.dll
+D:\Projects\Laptopspec\Laptopspec.Data\obj\Debug\net5.0\ref\Laptopspec.Data.dll
+D:\Projects\Laptopspec\Laptopspec.Data\obj\Debug\net5.0\Laptopspec.Data.pdb
+D:\Projects\Laptopspec\Laptopspec.Data\obj\Debug\net5.0\Laptopspec.Data.genruntimeconfig.cache

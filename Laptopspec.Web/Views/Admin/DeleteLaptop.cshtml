@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Delete Laptop";
+}
+@model IEnumerable<Laptopspec.Data.Models.LaptopDetail>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12 px-4 py-4">
+            <h2 class="text-primary text-center">Delete Laptop</h2>
+        </div>
+     </div>
+    <div class="row">
+        <div class="col-12 px-4 py-4">
+            <table class="table table-bordered bg-info">
+                <tr>
+                    <th>Laptop ID</th>
+                    <th>Laptop Name</th>
+                    <th>SSD</th>
+                    <th>RAM</th>
+                    <th>Action</th>
+                </tr>
+                @foreach(var item in Model)
+                  {
+                    <tr>
+                        <td>@item.LaptopId</td>
+                        <td>@item.LaptopName</td>
+                        <td>@item.Ssd</td>
+                        <td>@item.Ram</td>
+                        <td><a class="btn btn-danger" asp-action="DeleteLaptopData" asp-route-id="@item.LaptopId"><span class="fa fa-trash"></span> Delete</a></td>
+                    </tr>
+                  }
+            </table>
+        </div>
+    </div>
+</div>

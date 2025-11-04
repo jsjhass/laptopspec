@@ -1,0 +1,118 @@
+﻿@{
+    ViewData["Title"] = "Specification";
+}
+@model Laptopspec.Data.Models.LaptopDetail
+
+<div class="container">
+    <div class="row">
+        <div class="col-12 mt-4">
+            <h2 class="text-primary">@Model.LaptopName</h2><br />
+            <img src="~/images/@Model.Image" alt="laptop" />
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-12 my-4">
+            <table class="bg-info table-bordered">
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-microchip"></span> <b>Processor:</b></td>
+                    <td class="px-4 py-4">@Model.Processor</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-boxes"></span> <b>Processor Cores:</b></td>
+                    <td class="px-4 py-4">@Model.ProcessorCores</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-cube"></span> <b>Processor Speed:</b></td>
+                    <td class="px-4 py-4">@Model.ProcessorSpeed</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-memory"></span> <b>Ram</b></td>
+                    <td class="px-4 py-4">@Model.Ram</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-display"></span> <b>Display Size:</b></td>
+                    <td class="px-4 py-4">@Model.DisplaySize</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-desktop"></span> <b>Display Type:</b></td>
+                    <td class="px-4 py-4">@Model.DisplayType</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-deezer"></span> <b>Refresh Rate:</b></td>
+                    <td class="px-4 py-4">@Model.RefreshRate</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-desktop-alt"></span> <b>Resoltuion:</b></td>
+                    <td class="px-4 py-4">@Model.Resolution</td>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-usb"></span> <b>USB Port:</b></td>
+                    <td class="px-4 py-4">@Model.UsbPort</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-plug"></span> <b>HDMI Port:</b></td>
+                    <td class="px-4 py-4">@Model.HdmiPort</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-camera"></span> <b>Camera:</b></td>
+                    <td class="px-4 py-4">@Model.Camera</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-speaker-deck"></span> <b>Speaker:</b></td>
+                    <td class="px-4 py-4">@Model.Speaker</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-hard-drive"></span> <b>SSD/HDD :</b></td>
+                    <td class="px-4 py-4">@Model.Ssd</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-wifi"></span> <b>WiFi:</b></td>
+                    <td class="px-4 py-4">@Model.Wifi</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-weight"></span> <b>Weight:</b></td>
+                    <td class="px-4 py-4">@Model.Weight</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-headphones"></span> <b>Headphone Port:</b></td>
+                    <td class="px-4 py-4">@Model.Headphone</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-floppy-disk"></span> <b>OS:</b></td>
+                    <td class="px-4 py-4">@Model.Os</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-battery"></span> <b>Battery:</b></td>
+                    <td class="px-4 py-4">@Model.Battery</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-battery-half"></span> <b>Battery Backup:</b></td>
+                    <td class="px-4 py-4">@Model.BatteryBackup</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-battle-net"></span> <b>Battery Type:</b></td>
+                    <td class="px-4 py-4">@Model.BatteryType</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-bluetooth"></span> <b>Bluetooth:</b></td>
+                    <td class="px-4 py-4">@Model.Bluetooth</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-ethernet"></span> <b>Ethernet:</b></td>
+                    <td class="px-4 py-4">@Model.Ethernet</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class=" fa fa-rectangle-list"></span> <b>Graphics Card:</b></td>
+                    <td class="px-4 py-4">@Model.GraphicsCard</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-file-archive"></span> <b>Cache:</b></td>
+                    <td class="px-4 py-4">@Model.Cache</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-4"><span class="fa fa-indian-rupee-sign"></span> <b>Price:</b></td>
+                    <td class="px-4 py-4">@Model.Price</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>

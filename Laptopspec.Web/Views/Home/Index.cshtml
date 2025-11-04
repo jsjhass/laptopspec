@@ -1,0 +1,51 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+@model IEnumerable<Laptopspec.Data.Models.LaptopDetail>
+ 
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12 mt-4">
+            <div class="card bg-info rounded">
+                <div class="card-header">
+                    <h4 class="h4 text-secondary">Laptop By Brand</h4>
+                </div>
+                <div class="card-body">
+                    <a class="mx-4" asp-action="Showlaptop" asp-route-brand="Asus"><img src="~/images/asus.jpeg" alt="asus" /></a>
+                    <a class="mx-4" asp-action="Showlaptop" asp-route-brand="Lenovo"><img src="~/images/lenovo.jpeg" alt="lenovo" /></a>
+                    <a class="mx-4" asp-action="Showlaptop" asp-route-brand="Acer"><img src="~/images/acer.jpeg" alt="acer" /></a>
+                    <a class="mx-4" asp-action="Showlaptop" asp-route-brand="Dell"><img src="~/images/dell.jpeg" alt="dell" /></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        @foreach(var item in Model)
+            {
+                <div class="col-6 mt-4 px-4">
+                    <div class="card bg-white border-info rounded">
+                        <div class="card-body">
+                            <img src="~/images/@item.Image" class="laptopimage" alt="laptop" />
+                            <div class="text-info py-4">
+                                <b>@item.LaptopName</b><br />
+                                <span>@item.Processor</span> / <span>@item.Ssd</span> / <span>@item.Ram</span>
+                            </div>
+                            <div>
+                                <a asp-action="Laptopspecification" asp-route-id="@item.LaptopId" class="btn btn-info text-secondary">View Specification</a>
+                            </div>
+                        </div> 
+                    </div>
+                </div>
+            }
+    </div>
+    <input type="hidden" id="pn" value="2" />
+    <input type="hidden" id="max" value="@ViewBag.max" />
+    <div class="row" id="result">
+        
+    </div>
+    <div class="row">
+        <div class="col-12 text-center my-4">
+            <button id="btnPage" class="btn btn-info btn-lg"><span class="fa fa-laptop"></span> Load More Laptop</button>
+        </div>
+    </div>
+</div>

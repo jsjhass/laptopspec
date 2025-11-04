@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Laptopspec</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" />
+    <link rel="stylesheet" href="~/css/all.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-5">
+                    <img src="~/images/logo.png" alt="Laptopspec" />
+                </div>
+                <div class="col-5 pt-4">
+                    <form method="post" asp-action="Searchlaptop">
+                        <div class="input-group">
+                            <input type="text" name="search" class="form-control txtsearch" placeholder="Search laptop" required />
+                            <button type="submit" class="btn btn-secondary btn-sm btnsearch"><span class="fa fa-search"></span></button>
+                        </div>                        
+                     </form>
+                </div>
+                <div class="col-2 pt-4">
+                    <a asp-controller="Admin" asp-action="Index" class="text-secondary"><span class="fa fa-user-gear fa-2x"></span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3 mb-4">
+            @RenderBody()
+        </main>
+    </div>
+    <footer class="border-top footer text-muted bg-secondary mt-4">
+        <div class="container text-center text-white">
+            <p>Developed by jsjhass</p>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js"></script>
+</body>
+</html>

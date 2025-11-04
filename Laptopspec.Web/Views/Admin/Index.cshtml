@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Admin Login";
+    var error = TempData["error"];
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col my-4">
+            <form asp-action="LoginAdmin" method="post">
+                <div class="form-floating">
+                    <input type="password" id="txtPasskey" name="txtPasskey" class="form-control" placeholder="Enter Passkey" required />
+                    <label for="txtPasskey">Enter Passkey</label>
+                </div>
+                @if(error!=null)
+                  {
+                      <div class="alert alert-warning alert-dismissible mt-4">@error <button class="btn-close" data-dismiss="alert"></button></div>
+                   }
+                <div class="my-4">
+                    <button type="submit" class="btn btn-warning"><span class="fa fa-sign-in"></span> Login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

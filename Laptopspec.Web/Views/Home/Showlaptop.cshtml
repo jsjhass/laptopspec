@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Laptop Brand";
+}
+@model IEnumerable<Laptopspec.Data.Models.LaptopDetail>
+
+<div class="container-fluid mb-4">
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            <div class="col-6 mt-4 px-4">
+                <div class="card bg-white border-info rounded">
+                    <div class="card-body">
+                        <img src="~/images/@item.Image" class="laptopimage" alt="laptop" />
+                        <div class="text-info py-4">
+                            <b>@item.LaptopName</b><br />
+                            <span>@item.Processor</span> / <span>@item.Ssd</span> / <span>@item.Ram</span>
+                        </div>
+                        <div>
+                            <a asp-action="Laptopspecification" asp-route-id="@item.LaptopId" class="btn btn-info text-secondary">View Specification</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
